@@ -7,7 +7,7 @@ Master the various components of Hadoop ecosystem like Hadoop 2.7, Map Reduce, P
 Duration: 25 Hours
 
 Course Details: 
-Hadoop:
+**Hadoop:**
 
 |Day | Agenda	|Topics|	Duration|
 |---|---|--|---|
