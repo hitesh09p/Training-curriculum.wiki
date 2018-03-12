@@ -1,6 +1,6 @@
 #  **Hadoop Basic Course Curriculum**
 
-###  **ABOUT THIS COURSE **
+###  ABOUT THIS COURSE 
 
 Master the various components of Hadoop ecosystem like Hadoop 2.7, Map Reduce, Pig, Hive, HBase, Sqoop. Get hands-on practice on Cloud Labs by implementing real life projects in the domains of banking, telecommunication, social media, insurance, and e-commerce. The course is aligned to Cloudera CCA175 certification. This course is best suited for IT, data management, and analytics professionals looking to gain expertise in Big Data.
 
