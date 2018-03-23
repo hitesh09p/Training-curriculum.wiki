@@ -23,28 +23,26 @@ Level        : Beginner
  |       |            |   8.	Features of Hadoop.    |      |
  |       |            |    9.	How Hadoop Works?    |      |
  |       |            |    10.	What is Hadoop EcoSystem?    |      |
-|Day 2	|Installation | 1.	Hadoop Installation  | 2.5-3Hrs|
-|       |            | 2.	HDFS introduction|     |
-|       |            |3.	HDFS Commands |     |
-|Day 3	|Map Reduce |	1.	Map Reduce | 2.5-3Hrs    |
-|       |            | 2.	Map Reduce flow chart in Hadoop |     |
-|       |       |3.	Word count code	|     |
-|Day 4	|Hive |	1.	Hive introduction |  2.5-3Hrs| 
-|       |            |2.	Hive installation|     |
-|       |   |3.	Hive commands using command line interface|     |
-|       |   |4.	Hive commands (Loading Files into Hive)|     |
-|       |   |5.	Hive commands (Partitioning & Bucketing)|     |	
-|Day 5|	Pig|	1.	Introduction to Pig | 2Hrs|
-|       |   |2.	Installation of Pig|     |
-|       |   |3.	Pig Commands using command line interface|       |  
-|       |   |4.	Pig useful Commands, PIG- Running scripts|       |   |
-|Day 6	|Sqoop|	1.	Sqoop Introduction|2.5-3Hrs|
-|       |   |2.	Sqoop Installation|       |   
-|       |   |3.	Sqoop commands connecting to SQL and HDFS|       |   
-|       |   |4.	Sqoop commands (Import Data from RDBMS to HDFS )|       |   
-|       |   |5.	 Sqoop commands (Export Data from HDFS to RDBMS)|       |   	
-   |Day 7|	Hbase|	1.	Intro to Nosql (Coloumnr Storage)|  2.5Hrs     |  
-|       |  |2       Intro to HBase|       |  
-|       |  |3.	HBase VS RDBMS|       |  
-|       |  |4.	HBase Commands	|       | 
-|Day 8 |	Conclusion	|Questions and Answers|	4 Hrs|
+|Day 2	|Exploring HDFS | 11.	What is HDFS? | 60 min.|
+|       |            | 12.	HDFS Daemons Explained. (Namenode & Datanode)|     |
+|       |            |13.	HDFS Daemons: Secondary NameNode Explained. |     |
+|       |            |14.	How HDFS manages FileSystem MetaData? |     |
+|       |            |15.	What is Rack Awareness? |     |
+|       |            |16.	Hadoop version 1.x  Architecture Explained. |     |
+|       |            |17.	Namenode Federation Explained. |     |
+|Day 3	|Exploring MapReduce|18.	 What is Mapreduce?| 120 min.    |
+|       |            |19.	 Mapreduce Daemons JobTracker & TaskTracker Explained. |     |
+|       |       |20.	 What is Yarn?|     |
+|       |       |21.	Hadoop version 2.x Architecture Explained.|     |
+|       |            |22.	Mapreduce FlowChart in Hadoop |     |
+|       |   |23.	What is Key/Value Pair?|     |
+|       |   |24.	Hadoop Java API’s Explained.|     |
+|Day 4|Installing a single node, Distributed hadoop cluster|25.	Understanding Hadoop Operating Modes.	 | 60 min.|
+|       |   |26.	 Downloading & Installing Hadoop.|     |
+|       |   |27.	Configuring Hadoop & Starting up Hadoop Cluster.|       |  
+|Day 5	|Maintaining a Hadoop Cluster|	28.	Starting & Stopping Hadoop Daemons.|30 min.|
+|       |   |29.	Exploring Basic linux Commands.|       |   
+|       |   |30.	Exploring Commands in Hadoop.|       |   
+   |Day 6|	Programming with MapReduce|	32.	Basic Map Reduce Programming. |90 min     |  
+|       |  |33. Assignments|       |  
+|Day 7|	Conclusion	|Questions and Answers|	60 min.|
