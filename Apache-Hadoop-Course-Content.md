@@ -20,15 +20,17 @@ Apache Hadoop is an open source software platform for distributed storage and di
 
 ### **Course Level**
 
-* [Big Data & Apache Hadoop Basics](https://github.com/hitesh09p/Training-curriculum/wiki/Apache-Hadoop-Basic)
-
-**_Start your Bigdata and Hadoop Journey Here_**
+* [Big Data & Apache Hadoop Basics](https://github.com/hitesh09p/Training-curriculum/wiki/Apache-Hadoop-Basic) 
+ 
+  **_Start your Bigdata and Hadoop Journey Here_**
 
 * Advance 
 
-**_Jump to Advance Topics Here_**
+  **_Jump to Advance Topics Here_**
 
 * Expert
 
-**_Become an Expert_**
+  **_Become an Expert_**
+
+
 
