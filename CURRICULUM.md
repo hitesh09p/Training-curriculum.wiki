@@ -2,5 +2,5 @@
 
 [1. Hadoop Course](https://github.com/hitesh09p/Training-curriculum/wiki/Apache-Hadoop-Course-Content)
 
-[2. Hive Curriculum](https://github.com/hitesh09p/Training-curriculum/wiki/Hive-Curriculum)
+[2. Hive Curriculum](https://github.com/hitesh09p/Training-curriculum/wiki/Apache-Hive-Course-Content)
 
