@@ -21,7 +21,7 @@ This course is designed as a leap towards more advanced topics.It will enable yo
 |1.|  Introduction to Hadoop Ecosysetm|
 |2.|  Intoduction to Different Flavours of Hadoop|
 |3.|  How to Deploy & Configure Hadoop Cluster on AWS |
-|  |                              Day 2 |
+|  |  Day 2 |
 |1.| Intoduction to Hive|
 |2.|Hive commands using command line interface|
 |3.| Hive Complex Aggregation|
