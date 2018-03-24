@@ -13,7 +13,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
                     linux commands
      Level        : Beginner
 
-|     |  Day 1  |
+|     |  **Day 1**  |
 |-------|----|
 | Sr.No.|         Topic      |
 |1      |	Hadoop       |
@@ -21,7 +21,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |3      |     Features of Hive|
 |4      |  Architecture of Hive|
 |5	|      Working of Hive|
-|     | ** Day 2**  |
+|     |  **Day 2**  |
 |1     |HIVE Installation|
 |2     |Verifying JAVA Installation|
 |3     |Verifying Hadoop Installation|
@@ -32,7 +32,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |8     |	Derby|
 |9     |	Configuring Metastore of Hive|
 |10    |	Verifying Hive Installation|
-|      |   Day3   |
+|      |   **Day3**   |
 |1     |HIVE Basics|
 |2      |Primitive Datatypes, Collections_Arrays_maps, Structs & Unions |
 |3      |Create Database|
@@ -45,7 +45,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |10    |	Add Columns Statement|
 |11    |Replace Statement|
 |12    |	Drop Table Statement|
-|      |      Day 4         |   
+|      |      **Day 4 **        |   
 |1     |BUILt-IN OPERATORS|
 |2     |	Relational Operators|
 |3     |	Arithmetic Operators|
@@ -53,7 +53,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |5     |	Complex Operators|
 |6     |BUILT-IN FUNCTIONS|
 |7     |	Aggregate Functions|
-|      |       Day 5        |
+|      |       **Day 5**        |
 |1     |Partitioning & Bucketing|
 |2     |Adding a Partition|
 |3     |Renaming a Partition|
@@ -61,7 +61,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |5     |Introducing Bucketing|
 |6     |The advantages of bucketing|
 |7     |	How tables are bucketed|
-|      | Day 6             |
+|      | **Day 6**             |
 |1     |Summary|
 |2     |Q & A |
 |3     | Assignment|
