@@ -4,18 +4,13 @@ Comprehensive course on apache hive provides knowledge about the hadoop analytic
 Learners, at the end of this training will learn to access, handle, manipulate and analyze large data sets present in the hadoop cluster. They will be able to solve real case studies and work on projects with live data. Writing hiveql statements for the same as you write mapreduce program and writing udfs in order to solve the complex problems will be easy after this course completion.
 
 
-**WHAT ARE THE REQUIREMENTS?**
 
-•	Knowledge of distributed applications, how distributed applications work
-
-•	Knowledge of relational database applications such as mysql, oracle, etc.
-
-•	Familiarity with linux system and linux commands
 
 ## **Course Curriculum**
 
      Duration     : 6 days 
-     Pre-Requisite: Basic understanding of hadoop, Basic SQL Queries
+     Pre-Requisite: Knowledge of distributed applications(Hadoop),Knowledge of RDBMS,Familiarity with linux system and 
+                    linux commands
      Level        : Beginner
 
 |     |  Day 1  |
@@ -26,7 +21,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |3      |     Features of Hive|
 |4      |  Architecture of Hive|
 |5	|      Working of Hive|
-|      |     Day 2  |
+|     | ** Day 2**  |
 |1     |HIVE Installation|
 |2     |Verifying JAVA Installation|
 |3     |Verifying Hadoop Installation|
