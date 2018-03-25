@@ -34,6 +34,6 @@ Hive defines a simple SQL query language, called HiveQL, that enables users fami
 
   **_Jump to Advance Topics Here_**
 
-* [Expert<-- Click here]()
+* [Expert<-- Click here](https://github.com/hitesh09p/Training-curriculum/wiki/Apche-Hive-Expert-Level)
 
   **_Become an Expert_**
