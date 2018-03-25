@@ -30,7 +30,7 @@ Hive defines a simple SQL query language, called HiveQL, that enables users fami
  
   **_Start your Bigdata and Hive Journey Here_**
 
-* [Advance<-- Click here]() 
+* [Advance<-- Click here](https://github.com/hitesh09p/Training-curriculum/wiki/Apache-Hive-Advance) 
 
   **_Jump to Advance Topics Here_**
 
