@@ -38,3 +38,9 @@ This course is designed as a leap towards more advanced topics. It will enable y
 |4     |Right outer join|
 |5      |Map side join|
 |6    |  Examples |
+|     |  **Day 5**  |
+|1     |Text File|
+|2     |SequenceFile|
+|3     |RC & ORC Files|
+|4     |Avro Files|
+|5      |Parquet.|
