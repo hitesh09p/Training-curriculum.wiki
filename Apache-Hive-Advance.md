@@ -11,14 +11,30 @@ This course is designed as a leap towards more advanced topics. It will enable y
 |     |  **Day 1**  |
 |-------|----|
 | Sr.No.|         Topic      |
-|1      |	Hadoop       |
-|2      |       What is Hive?|
-|3      |     Features of Hive|
-|4      |  Architecture of Hive|
-|5	|      Working of Hive|
+|1      |Intro. to Hive   |
+|2      |Installation and configuration of HDP cluster      |
+|3      | Hive view from HDP Ambari|
+|4      | Connect HDP hive from Sql Workbench |
 |     |  **Day 2**  |
-|1     |HIVE Installation|
-|2     |Verifying JAVA Installation|
-|3     |Verifying Hadoop Installation|
-|4     |Downloading Hive|
-|5      |Installing Hive|
+|1     |Partitioning & Bucketing|
+|2     |Static Partitioning|
+|3     |Dynamic Partitioning|
+|4     |Alter Partitioned table|
+|5      |Bucketing|
+|     |  **Day 3**  |
+|1     |Views & Indexing|
+|2     |Creating a view & Index|
+|3     |examples|
+|4     |Dropping View & Index|
+|5      |Advantages of Views & Indexing|
+|     |  **Day 4**  |
+|1     |UDF'S Advance|
+|2     |What is UDF?|
+|3     |UDF Implementation-Practical|
+|     |  **Day 5**  |
+|1     |Hive Joins|
+|2     |Inner Join|
+|3     |Left outer join|
+|4     |Right outer join|
+|5      |Map side join|
+|6    |  Examples |
