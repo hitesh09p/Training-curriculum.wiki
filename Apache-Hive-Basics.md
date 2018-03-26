@@ -45,7 +45,7 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 |10    |	Add Columns Statement|
 |11    |Replace Statement|
 |12    |	Drop Table Statement|
-|      |      **Day 4 **        |   
+|      |      **Day 4**        |   
 |1     |BUILt-IN OPERATORS|
 |2     |	Relational Operators|
 |3     |	Arithmetic Operators|
