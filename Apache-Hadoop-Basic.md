@@ -7,8 +7,13 @@ It covers everything what you need as a Big Data Beginner. Learn about Big Data 
 ### **Course Curriculum**
 ```
 Duration     : 6 days 
+Description  : Hadoop Basics
+Objective    : Basic understanding of Hadoop
 Pre-Requisite: Basic understanding of programming, Basic understanding of Linux.
+Training     : WebEx 
+Methodology
 Level        : Beginner
+
 ```
 
 |Day | Agenda	|Topics|	Duration|
