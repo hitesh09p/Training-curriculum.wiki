@@ -8,39 +8,35 @@ This course is designed as a leap towards more advanced topics. It will enable y
     Pre-Requisite: Completion of Big data & Apache Hive Basic course
     Level        : Advance
 
-|     |  **Day 1**  |
-|-------|----|
-| Sr.No.|         Topic      |
-|1      |Intro. to Hive   |
-|2      |Installation and configuration of HDP cluster      |
-|3      | Hive view from HDP Ambari|
-|4      | Connect HDP hive from Sql Workbench |
-|     |  **Day 2**  |
-|1     |Partitioning & Bucketing|
-|2     |Static Partitioning|
-|3     |Dynamic Partitioning|
-|4     |Alter Partitioned table|
-|5      |Bucketing|
-|     |  **Day 3**  |
-|1     |Views & Indexing|
-|2     |Creating a view & Index|
-|3     |examples|
-|4     |Dropping View & Index|
-|5      |Advantages of Views & Indexing|
-|     |  **Day 4**  |
-|1     |UDF'S Advance|
-|2     |What is UDF?|
-|3     |UDF Implementation-Practical|
-|     |  **Day 5**  |
-|1     |Hive Joins|
-|2     |Inner Join|
-|3     |Left outer join|
-|4     |Right outer join|
-|5      |Map side join|
-|6    |  Examples |
-|     |  **Day 5**  |
-|1     |Text File|
-|2     |SequenceFile|
-|3     |RC & ORC Files|
-|4     |Avro Files|
-|5      |Parquet.|
+|Day | Agenda	|Topics|	Duration|
+|---|---|--|---|
+|Day 1	|Introduction to Hive  |1.Installation and configuration of HDP cluster  |   90 min.|
+|       |            |            2.Hive view from HDP Ambari. |     |
+|       |            |     3.	Connect HDP hive from Sql Workbench. |     |
+ |Day 2	|Partitioning & Bucketing | 1.Static Partitioning | 60 min.|
+|       |            |            2.Dynamic Partitioning |     |
+|       |            |     3.	Alter Partitioned table |     |
+|       |             | 4.Bucketing|    |
+|Day 3	|Views & Indexing| 1.Creating a view & Index| 60 min.|
+|       |            |            2.examples |     |
+|       |            |     3.Dropping View & Index |     |
+|       |             | 4.Advantages of Views & Indexing|    |
+|Day 4	|what is UDF'S in Hive| 1.UDF'S Advance| 60 min.|
+|       |            |            2.UDF Implementation-Practical|     |
+|Day 5	|Hive Joins| 1.Inner Join | 60 min.|
+|       |            | 2.Left outer join|     |
+|       |            |     3.Right outer join |     |
+|       |             | 4.Map side join|    |
+|Day 6	|Different File Formats| 1.Text File | 60 min.|
+|       |            | 2.SequenceFile|     |
+|       |            |     3.RC & ORC Files|     |
+|       |             | 4.Avro Files|    |
+|       |           | 5.Parquet.| | 
+
+
+
+
+
+
+
+
