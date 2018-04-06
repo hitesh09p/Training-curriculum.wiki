@@ -15,37 +15,35 @@ This course is designed as a leap towards more advanced topics.It will enable yo
         Pre-Requisite: Completion of Big Data & hadoop Basic course
         Level        : Advance
 
-|       | **Day 1**|
-|----|-----|
-|  Sr No.   |   Topic     | 
-|1.|  Introduction to Hadoop Ecosysetm|
-|2.|  Intoduction to Different Flavours of Hadoop|
-|3.|  How to Deploy & Configure Hadoop Cluster on AWS |
-|  |  **Day 2** |
-|1.| Intoduction to Hive|
-|2.|Hive commands using command line interface|
-|3.| Hive Complex Aggregation|
-|4.|Hive Partitioning & Bucketing in Detail|
-|5.|Hive all Joins & UDF's|
-|   |   **Day 3**|
-|1|Intoduction to Pig|
-|2.|Pig Commands using command line interface |
-|3.|Pig useful Commands, PIG- Running scripts |
-|4.|Pig Operators & Functions|
-|      |**Day 4**|
-| 1. |Introduction to Sqoop|
-|2.|Sqoop Installation |
-|3.|	Sqoop Import Data from RDBMS to HDFS 
-|4.|	 Sqoop Export Data from HDFS to RDBMS|
-|5.| Sqoop Job & Eval|
-|  | **Day 5**|
-|1.| Introduction to Nosql|
-|2.|What is Coloumnr Storage?|
-|3.|Architecture of Hbase|
-|4.|Integration of Hbase to Hadoop|
-|5.|CRUD Operations |
-|  |  **Day 6**  |
-|1.  | Summary   |
-|2.| Q & A|
-|3. |Assignments|
+|Day | Agenda	|Topics|	Duration|
+|---|---|--|---|
+|Day 1	|Introduction to Hadoop Ecosystem |1.Intoduction to Different Flavours of Hadoop                   |   60 min.|
+|       |            |         2.How to Deploy Hadoop Cluster on AWS |     |
+|       |            |         3. All configurations of Hadoop on AWS |     |
+| Day 2   |  Intoduction to Hive | 1. Hive commands using command line interface    | 60 min.    |
+ |       |            |    2.	Hive Complex Aggregation    |      |
+ |       |            |    3.	Hive Partitioning & Bucketing in Detail    |      |
+ |       |            |    4.	Hive all Joins & UDF's   |      |
+ |Day 3   |   Intoduction to Pig         |  1. Pig Commands using command line interface     |60 min.      |
+ |       |            |  2. Pig useful Commands, PIG- Running scripts    |      |
+ |       |            |    3.Pig Operators & Functions  |      |
+ |       |            |    4. Pig joins   |      |
+|Day 4   |   Intoduction to Sqoop|  1.Sqoop Import Data from RDBMS to HDFS     |60 min.      |
+ |       |            |  2. Sqoop Export Data from HDFS to RDBMS   |      |
+ |       |            |    3. Sqoop Job & Eval  |      |
+ |       |            |    4. Sqoop using Hue   |      |
+|Day 5  |   Introduction to Hbase|  1.Introduction to Nosql     |60 min.      |
+ |       |            |  2. What is Coloumnr Storage?   |      |
+ |       |            |    3. Architecture of Hbase |      |
+ |       |            |    4. Integration of Hbase to Hadoop   |      |
+|          |        |5.CRUD Operations|           |
+|Day 6  |   Summary| 1. Q & A  |60 min.      |
+ |       |            |  2.Assignments   |      |
+
+
+
+
+
+
+
 
