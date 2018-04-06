@@ -1,4 +1,3 @@
-
 ### **Description**
 
 This course is designed as a leap towards more advanced topics.It will enable you to deploy hadoop Cluster on AWS, Microsoft Azure like Cloud Platforms. Also this course talks about integration of different different tools from Hadoop Ecosystem like Hive, Sqoop, Hbase, Spark, pig, ambari etc.
@@ -10,9 +9,13 @@ This course is designed as a leap towards more advanced topics.It will enable yo
 |Learn Hadoop Ecosystem Tools Hive, Pig, Sqoop, Hbase etc. |
 
 ### **Course Curriculum**
-
-        Duration     : 6 days
+ 
+        Duration     : 6 days 
+        Description  : Advance hadoop
+        Objective    : In-depth Understanding of Hadoop Ecosystem.
         Pre-Requisite: Completion of Big Data & hadoop Basic course
+        Training     : WebEx 
+        Methodology
         Level        : Advance
 
 |Day | Agenda	|Topics|	Duration|
@@ -39,11 +42,3 @@ This course is designed as a leap towards more advanced topics.It will enable yo
 |          |        |5.CRUD Operations|           |
 |Day 6  |   Summary| 1. Q & A  |60 min.      |
  |       |            |  2.Assignments   |      |
-
-
-
-
-
-
-
-
