@@ -9,9 +9,14 @@ Learners, at the end of this training will learn to access, handle, manipulate a
 ## **Course Curriculum**
 
      Duration     : 6 days 
+     Description  : Hive Basics
+     Objective    : Basic understanding of Hive
      Pre-Requisite: Knowledge of distributed applications(Hadoop),Knowledge of RDBMS,Familiarity with linux system and 
                     linux commands
+     Training     : WebEx 
+     Methodology
      Level        : Beginner
+
 
 |Day | Agenda	|Topics|	Duration|
 |---|---|--|---|
