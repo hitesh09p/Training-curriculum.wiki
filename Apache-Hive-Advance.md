@@ -4,9 +4,13 @@ This course is designed as a leap towards more advanced topics. It will enable y
 
 ### **Course Curriculum**
 
-    Duration     : 6 days
+    Duration     : 6 days 
+    Description  : Hive Advance
+    Objective    : In-depth understanding of Hive
     Pre-Requisite: Completion of Big data & Apache Hive Basic course
-    Level        : Advance
+    Training     : WebEx 
+    Methodology
+    Level        : Beginner
 
 |Day | Agenda	|Topics|	Duration|
 |---|---|--|---|
